@@ -1,0 +1,6 @@
+{
+  "watch": ["index.js", "src"],
+  "ext": "js",
+  "ignore": ["*.test.js", "../client/**", ".env"],
+  "delay": 1000
+}
